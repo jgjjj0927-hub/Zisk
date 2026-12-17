@@ -1,18 +1,73 @@
-Rust Visual C++ prerequisites
+I'm going to ask you the value of each of these installation options.
+You may simply press the Enter key to leave unchanged.
 
-Rust requires a linker and Windows API libraries but they don't seem to be
-available.
+Default host tuple? [x86_64-pc-windows-msvc]
 
-These components can be acquired through a Visual Studio installer.
 
-1) Quick install via the Visual Studio Community installer
-   (free for individuals, academic uses, and open source).
+Default toolchain? (stable/beta/nightly/none) [stable]
 
-2) Manually install the prerequisites
-   (for enterprise and advanced users).
 
-3) Don't install the prerequisites
-   (if you're targeting the GNU ABI).
+Profile (which tools and data to install)? (minimal/default/complete) [default]
 
->
+
+Modify PATH variable? (Y/n)
+y
+
+
+Current installation options:
+
+
+    default host tuple: x86_64-pc-windows-msvc
+     default toolchain: stable
+               profile: default
+  modify PATH variable: yes
+
+1) Proceed with selected options (default - just press enter)
+2) Customize installation
+3) Cancel installation
+>3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
